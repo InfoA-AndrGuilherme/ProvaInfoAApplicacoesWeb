@@ -1,0 +1,70 @@
+.container-multiplicar{
+    .navegacao{
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        margin-bottom: 50px;
+        background-color: gray;
+        padding: 10px;
+        a{
+            text-decoration: none;
+            color: black;
+        }
+    }
+    .titulo{
+        margin-left: 50px;
+    }
+    .multiplicar{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        justify-items: center;
+        align-items: center;
+        
+        .texto{
+            margin-top: 10px;
+            margin-bottom: 50px;
+            border: 2px solid black;
+            width: 800px;
+            height: 100px;
+            text-align: center;
+            display: flex;
+            justify-content: center;
+            justify-items: center;
+            align-items: center;
+        }
+        .calculo{
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            background-color: white;
+            padding: 40px;
+            border-radius: 10px;
+
+            .bt-calcular{
+                width: 150px;
+                height: 30px;
+                border-radius: 10px;
+                border: 2px solid blue;
+                background-color: #5555f3;
+                color: white;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+            }
+        }
+        label{
+            margin-bottom: 15px;
+
+            font-size: 18px;
+        }
+        input{
+            margin-bottom: 20px;
+            width: 300px;
+            height: 30px;
+            border-radius: 10px;
+            background-color: lightgray;
+            border: 2px solid black;
+        }
+    }
+}

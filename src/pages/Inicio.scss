@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: lightgray;
+    h1{
+        font-family: cursive;
+        margin-bottom: 50px;
+    }
+}
+.container-inicio{
+    
+    .navegacao{
+        display: flex;
+        gap: 50px;
+        justify-content: center;
+        margin-bottom: 80px;
+        background-color: gray;
+        padding: 10px;
+        a{
+            text-decoration: none;
+            color: black;
+        }
+    }
+}
